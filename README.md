@@ -1,16 +1,18 @@
-## Hi there 👋
+### Hi, I'm Wes Johnson
 
-<!--
-**thewesjohnson/thewesjohnson** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Platform TPM · ML Systems & Inference** · Former Google TPM (Android Platform Development)
 
-Here are some ideas to get you started:
+[LinkedIn](https://linkedin.com/in/thewesjohnson) · [X (@thewesjohnson)](https://x.com/thewesjohnson)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I build and benchmark open-source inference infrastructure, compiler backends, and local-to-cloud ML tooling.
+
+---
+
+#### Featured Project
+- **[`ggml-xla`](https://github.com/thewesjohnson/ggml-xla)** — A pure-C++ Cloud TPU backend for unmodified `llama.cpp` via the public PJRT C API, StableHLO, Shardy SPMD, and C++ Mosaic VMEM kernels.
+  - Zero Python/JAX at inference time, zero per-model code, Day-0 coverage across `llama.cpp`'s 191 architectures and GGUF quantizations (`Q2_0` ternary, `Q4_K`, `Q6_K`, `Q8_0`).
+  - Runs **Gemma 4 26B-A4B** (`750 tok/s` @ `B=64`, ~\$0.30/1M output on Spot) and **Bonsai 2.5 27B** (`296 tok/s`, bit-exact) on a single `v6e-1` chip, and **Qwen3.8-Flash-Next (100B+)** on `v6e-4`.
+  - [1-click Colab / Cloud TPU Quickstart](https://colab.research.google.com/github/thewesjohnson/ggml-xla/blob/main/notebooks/ggml_xla_tpu_quickstart.ipynb)
+
+#### Focus Areas
+`OpenXLA / PJRT` · `StableHLO` · `Cloud TPU (v5e / v6e)` · `llama.cpp / ggml` · `Quantized Inference` · `Platform Engineering`
