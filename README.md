@@ -4,7 +4,7 @@
 
 [LinkedIn](https://linkedin.com/in/thewesjohnson) · [X (@thewesjohnson)](https://x.com/thewesjohnson)
 
-Hands-on Platform TPM bridging ML systems, accelerator infrastructure, and developer ecosystems. I take technical concepts from working prototype to cross-org execution.
+Platform TPM leading complex infrastructure, AI, and developer platform programs. Hands-on enough to validate architectures in code, focused on driving alignment and execution across engineering orgs.
 
 ---
 
