@@ -2,7 +2,7 @@
 
 **Platform TPM · ML Systems & Inference** · Former Google TPM (Android Platform Development)
 
-[LinkedIn](https://linkedin.com/in/thewesjohnson) · [X (@thewesjohnson)](https://x.com/thewesjohnson)
+[LinkedIn](https://linkedin.com/in/thewesjohnson) · [X (@thewesjohnson)](https://x.com/thewesjohnson)  · wesjohnsontech@gmail.com 
 
 Platform TPM leading complex infrastructure, AI, and developer platform programs. Hands-on enough to validate architectures in code, focused on driving alignment and execution across engineering orgs.
 
