@@ -11,7 +11,7 @@ I build and benchmark open-source inference infrastructure, compiler backends, a
 #### Featured Project
 - **[`ggml-xla`](https://github.com/thewesjohnson/ggml-xla)** — A pure-C++ Cloud TPU backend for unmodified `llama.cpp` via the public PJRT C API, StableHLO, Shardy SPMD, and C++ Mosaic VMEM kernels.
   - Zero Python/JAX at inference time, zero per-model code, Day-0 coverage across `llama.cpp`'s 191 architectures and GGUF quantizations (`Q2_0` ternary, `Q4_K`, `Q6_K`, `Q8_0`).
-  - Runs **Gemma 4 26B-A4B** (`750 tok/s` @ `B=64`, ~\$0.30/1M output on Spot) and **Bonsai 2.5 27B** (`296 tok/s`, bit-exact) on a single `v6e-1` chip, and **Qwen3.8-Flash-Next (100B+)** on `v6e-4`.
+  - Runs **Gemma 4 26B-A4B** (`750 tok/s` @ `B=64`, ~$0.30/1M output on Spot) and **Bonsai 2.5 27B** (`296 tok/s`, bit-exact) on a single `v6e-1` chip, and **Qwen3.8-Flash-Next (100B+)** on `v6e-4`.
   - [1-click Colab / Cloud TPU Quickstart](https://colab.research.google.com/github/thewesjohnson/ggml-xla/blob/main/notebooks/ggml_xla_tpu_quickstart.ipynb)
 
 #### Focus Areas
