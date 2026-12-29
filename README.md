@@ -4,7 +4,7 @@
 
 [LinkedIn](https://linkedin.com/in/thewesjohnson) · [X (@thewesjohnson)](https://x.com/thewesjohnson)
 
-I build and benchmark open-source inference infrastructure, compiler backends, and local-to-cloud ML tooling.
+Hands-on Platform TPM bridging ML systems, accelerator infrastructure, and developer ecosystems. I take technical concepts from working prototype to cross-org execution.
 
 ---
 
