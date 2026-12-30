@@ -16,3 +16,8 @@ Platform TPM leading complex infrastructure, AI, and developer platform programs
 
 #### Focus Areas
 `OpenXLA / PJRT` · `StableHLO` · `Cloud TPU (v5e / v6e)` · `llama.cpp / ggml` · `Quantized Inference` · `Platform Engineering`
+## Public RFCs & Upstream Engagement
+
+- [OpenXLA Discuss RFC](https://groups.google.com/a/openxla.org/g/openxla-discuss/c/TLz8mqFiueY)
+- [vLLM TPU issue](https://github.com/vllm-project/tpu-inference/issues/4166)
+- [JAX discussion](https://github.com/jax-ml/jax/discussions/43812)
